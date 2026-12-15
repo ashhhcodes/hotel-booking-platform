@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bg-alabaster: #FAF8F5;
+  --surface-limestone: #F2EDE4;
+  --surface-white: #FFFFFF;
+  --accent-forest: #1B3022;
+  --accent-brass: #B08D57;
+  --text-ink: #1C1B19;
+  --text-stone: #6E6A63;
+  --border-sand: #E5DFD5;
+}
+
+@theme inline {
+  --color-alabaster: #FAF8F5;
+  --color-limestone: #F2EDE4;
+  --color-forest: #1B3022;
+  --color-brass: #B08D57;
+  --color-ink: #1C1B19;
+  --color-stone: #6E6A63;
+  --color-sand: #E5DFD5;
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-alabaster);
+  color: var(--text-ink);
+}
+
+body {
+  background-color: var(--bg-alabaster);
+  color: var(--text-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background-color: #1B3022;
+  color: #FAF8F5;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+    color: #1C1B19 !important;
+  }
+}
