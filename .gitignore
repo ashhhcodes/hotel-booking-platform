@@ -1,0 +1,12 @@
+# Dependencies & build output
+/node_modules
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment secrets & local LLM notes
+.env*
+PROJECT_CONTEXT.md
+.vercel
