@@ -27,3 +27,9 @@ A full-stack, 14-page hospitality reservation platform and restaurant management
 
 ## Concurrency & Double-Booking Prevention
 Room assignments are handled inside PostgreSQL via create_hotel_booking(...) using SELECT ... FOR UPDATE SKIP LOCKED across the 40 numbered rooms (101–406). Overlapping date ranges (check_in < existing_check_out AND check_out > existing_check_in) are blocked at the database transaction layer, returning HTTP 409 if a tier reaches full occupancy.
+
+## Local Setup & Environment Variables
+1. Install dependencies: `npm install`
+2. Create `.env.local` with `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+3. Execute `supabase/schema_and_seed.sql` in your Supabase SQL Editor
+4. Start the server: `npm run dev`
