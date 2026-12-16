@@ -10,3 +10,5 @@ next-env.d.ts
 .env*
 PROJECT_CONTEXT.md
 .vercel
+
+*.log
