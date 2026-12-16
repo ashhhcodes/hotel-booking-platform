@@ -8,3 +8,19 @@ A full-stack, 14-page hospitality reservation platform and restaurant management
 - **Hotel-Cum-Restaurant Dining (/dining):** Full **Breakfast**, **Lunch**, **Dinner**, and **Beverages** menus with dietary filters, live table reservations, and checkout meal packages.
 - **Staff Control Panel (/admin):** PIN-protected (2026) operations dashboard featuring a live 40-room visual rack grid, reservation check-in/check-out workflow, live restaurant menu CMS, and inquiry management.
 - **Technical SEO:** Dynamic /robots.txt (disallowing /admin and /api/) and /sitemap.xml covering all public routes and room tiers.
+
+## 14-Page Sitemap
+1. / — Home & Live Date Availability Search
+2. /rooms — Rooms & Suites Catalog with Live Remaining Counts
+3. /rooms/[slug] — Dynamic Room Tier Specifications & Wing Details
+4. /dining — Courtyard Restaurant (Breakfast, Lunch, Dinner, Beverages) & Table Booking
+5. /facilities — Infinity Pool, Prana Spa, Technogym, Co-Working & EV Charging
+6. /experiences — Curated Heritage Walks & Wellness Rituals
+7. /events — Banquets, Weddings & Venue Proposal Inquiries
+8. /gallery — Filterable Architectural & Hospitality Gallery
+9. /offers — Seasonal Privileges (DIRECT15, WEEKEND20, DINEFREE)
+10. /about — 1928 Restoration, Sustainability Metrics & Culinary Leadership
+11. /contact — Concierge Desk, House Policies & FAQ Accordion
+12. /book — Multi-Step Room Checkout with Meal Plans & Add-ons
+13. /bookings — Guest Reservation Lookup, Cancellation & Printable Voucher
+14. /admin — Staff Control Panel (Demo PIN: 2026)
