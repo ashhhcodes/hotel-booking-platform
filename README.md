@@ -24,3 +24,6 @@ A full-stack, 14-page hospitality reservation platform and restaurant management
 12. /book — Multi-Step Room Checkout with Meal Plans & Add-ons
 13. /bookings — Guest Reservation Lookup, Cancellation & Printable Voucher
 14. /admin — Staff Control Panel (Demo PIN: 2026)
+
+## Concurrency & Double-Booking Prevention
+Room assignments are handled inside PostgreSQL via create_hotel_booking(...) using SELECT ... FOR UPDATE SKIP LOCKED across the 40 numbered rooms (101–406). Overlapping date ranges (check_in < existing_check_out AND check_out > existing_check_in) are blocked at the database transaction layer, returning HTTP 409 if a tier reaches full occupancy.
